@@ -19,13 +19,14 @@ Do all basic Operations
 * h) delete end node
 * i) delete at particular index node
 
-
+<br />
 * Print reverse linkedlist - hint : recursion
 * Print n-th element from last 
 * Detect closed loop in linkedlist - hint : there is algo/proof/theorem for this 
 * Delete duplicate elements in linkedlist
 <br />
-More Problems yet to be added….
+<b>More Problems yet to be added….</b>
+<br />
 Do Contribute :+1: 
 
 
