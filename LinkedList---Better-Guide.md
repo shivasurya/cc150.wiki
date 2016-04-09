@@ -9,22 +9,22 @@ MycodeSchool linkedlist playlist
 # Problem Set :
 
 Do all basic Operations 
-a) construct basic linkedlist
-b) insert at head
-c) insert at end
-d) insert at middle(of course you have to traverse till end and have a counter and divide it)
-e) insert at particular index
-f) Update at head,end,particular node
-g) delete a head node
-h) delete end node
-i) delete at particular index node
+* a) construct basic linkedlist
+* b) insert at head
+* c) insert at end
+* d) insert at middle(of course you have to traverse till end and have a counter and divide it)
+* e) insert at particular index
+* f) Update at head,end,particular node
+* g) delete a head node
+* h) delete end node
+* i) delete at particular index node
 
 
-Print reverse linkedlist - hint : recursion
-Print n-th element from last 
-Detect closed loop in linkedlist - hint : there is algo/proof/theorem for this 
-Delete duplicate elements in linkedlist
-
+* Print reverse linkedlist - hint : recursion
+* Print n-th element from last 
+* Detect closed loop in linkedlist - hint : there is algo/proof/theorem for this 
+* Delete duplicate elements in linkedlist
+<br />
 More Problems yet to be added….
 Do Contribute :+1: 
 
